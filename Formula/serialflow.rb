@@ -1,25 +1,25 @@
 class Serialflow < Formula
   desc "Stream serial data from any machine to the SerialFlow web studio"
   homepage "https://serialflow.app"
-  version "0.2.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Nirosoftware/serialflow-releases/releases/download/v0.2.0/serialflow-macos-arm"
-      sha256 "a2537a45685d42f5687e4985dcc10f4fb7dd8fb25592cc6ab8197cc022272cd5"
+      url "https://github.com/Nirosoftware/serialflow-releases/releases/download/v0.4.0/serialflow-macos-arm"
+      sha256 "96c94fc96aaf15ab803d487035d6bdcc123b1877ef8c0567665da92031f8f71f"
     else
-      url "https://github.com/Nirosoftware/serialflow-releases/releases/download/v0.2.0/serialflow-macos-intel"
-      sha256 "aeafbd220b096a30ddd4d33b0bb5f594d1fd3c4da0a67df3a83a7350a76b7b8b"
+      url "https://github.com/Nirosoftware/serialflow-releases/releases/download/v0.4.0/serialflow-macos-intel"
+      sha256 "d5979ecaddd28717d795cec1da8314f6e2ea50c371b0c3448c122ec9e0b3dec3"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Nirosoftware/serialflow-releases/releases/download/v0.2.0/serialflow-linux-arm64"
-      sha256 "8722ff865e4faaf0e804796195e7ac77cccf8aeeea24b48162d3bd5c6f8a0412"
+      url "https://github.com/Nirosoftware/serialflow-releases/releases/download/v0.4.0/serialflow-linux-arm64"
+      sha256 "84ae10e4a8dae3c48d4dbd695114541c44fe1a17b4a7d51884ac92476ad05ef1"
     else
-      url "https://github.com/Nirosoftware/serialflow-releases/releases/download/v0.2.0/serialflow-linux-x64"
-      sha256 "15895ee23358151e83c706f1733bd4a6432ed190d02f5caeba7e8795076d1bb2"
+      url "https://github.com/Nirosoftware/serialflow-releases/releases/download/v0.4.0/serialflow-linux-x64"
+      sha256 "f4b97b21191c4b38227ab3b5888f30562ea20f8a3e67ac307ad35c926c090849"
     end
   end
 
